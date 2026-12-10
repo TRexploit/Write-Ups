@@ -1,5 +1,5 @@
 # Day 4 - /home Alone
-**Author:** Zurando  
+**Author:** TRexploit (Rex)  
 **Room:** https://tryhackme.com/room/linuxcli-aoc2026-h0bct7wopg
 
 ---
