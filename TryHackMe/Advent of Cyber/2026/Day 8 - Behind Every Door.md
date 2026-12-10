@@ -1,5 +1,5 @@
 # Day 8 - Behind Every Door
-**Author:** Zurando  
+**Author:** TRexploit (Rex)  
 **Room:** https://tryhackme.com/room/directorybruteforcing-aoc2026-x8fj2k4rqp
  
 ---
