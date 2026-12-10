@@ -1,5 +1,5 @@
 # Day 6 - hLLM Alone
-**Author:** Zurando  
+**Author:** TRexploit (Rex)  
 **Room:** https://tryhackme.com/room/llmfundamentals-aoc2026-2plxn2049t
  
 ---
