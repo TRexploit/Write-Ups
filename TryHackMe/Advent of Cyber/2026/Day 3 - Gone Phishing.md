@@ -1,5 +1,5 @@
 # Day 3 - Gone Phishing
-**Author:** Zurando  
+**Author:** TRexploit (Rex)  
 **Room:** https://tryhackme.com/room/phishing-aoc2026-o2380uhfet
  
 ---
