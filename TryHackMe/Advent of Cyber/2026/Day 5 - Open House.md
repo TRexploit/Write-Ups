@@ -1,5 +1,5 @@
 # Day 5 - Open House
-**Author:** Zurando  
+**Author:** TRexploit (Rex)  
 **Room:** https://tryhackme.com/room/osint-aoc2026-ux3m6ejgdy
 
 ---
