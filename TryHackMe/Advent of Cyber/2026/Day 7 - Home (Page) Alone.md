@@ -1,5 +1,5 @@
 # Day 7 - Home (Page) Alone
-**Author:** Zurando  
+**Author:** TRexploit (Rex)  
 **Room:** https://tryhackme.com/room/webbasics-aoc2026-hap1rzb4an
  
 ---
