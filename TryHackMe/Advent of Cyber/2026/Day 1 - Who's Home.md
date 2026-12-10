@@ -1,5 +1,5 @@
 # Day 1 - Who's Home?
-**Author:** Zurando  
+**Author:** TRexploit (Rex)  
 **Room:** https://tryhackme.com/room/useraccounts-aoc2026-cynuneio91
  
 ---
