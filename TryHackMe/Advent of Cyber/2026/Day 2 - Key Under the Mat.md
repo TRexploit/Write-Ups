@@ -1,5 +1,5 @@
 # Day 2 - Key Under the Mat
-**Author:** Zurando  
+**Author:** TRexploit (Rex)  
 **Room:** https://tryhackme.com/room/passwordsecurity-aoc2026-vo0cxhha12
  
 ---
